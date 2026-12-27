@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Touge Club: privacy and help</title>
+<meta name="description" content="How Touge Club handles your data, and answers to common questions.">
+<style>
+:root { --blue: #2F6FB2; --night: #1F4E82; --paper: #F4F5F2; --ink: #22252B; --soft: #555A63; --yellow: #FFD21F; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, .sign nav a { font-family: "Avenir Next Condensed", "Arial Narrow", system-ui, sans-serif; font-weight: 800; line-height: 1.1; }
+.sign { background: var(--blue); color: #fff; padding: 14px; }
+.board { border: 3px solid #fff; border-radius: 14px; max-width: 1040px; margin: 0 auto; padding: 28px clamp(18px, 4vw, 44px); display: grid; grid-template-columns: 1fr minmax(150px, 300px); gap: 24px; align-items: center; }
+h1 { font-size: clamp(2.6rem, 8vw, 4.6rem); }
+.board p { font-size: 1.2rem; max-width: 32ch; margin-top: 10px; }
+.board svg { width: 100%; height: auto; max-height: 300px; }
+.sign nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.sign nav a { color: var(--ink); background: var(--paper); text-decoration: none; font-size: 1.25rem; padding: 11px 18px; border-radius: 9px; }
+.sign nav a:hover { background: var(--yellow); }
+main { max-width: 1040px; margin: 0 auto; padding: 0 clamp(18px, 5vw, 60px) 72px; }
+section { padding-top: 56px; }
+h2 { font-size: 2.3rem; margin-bottom: 14px; }
+h3 { font-size: 1.125rem; line-height: 1.35; margin: 26px 0 4px; }
+p, li { max-width: 66ch; }
+p + p { margin-top: 12px; }
+a { color: var(--night); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; box-shadow: 0 0 0 3px var(--ink); border-radius: 4px; }
+.short { font-size: 1.3rem; line-height: 1.5; }
+.soft { color: var(--soft); }
+footer { max-width: 1040px; margin: 0 auto; padding: 0 clamp(18px, 5vw, 60px) 48px; color: var(--soft); }
+@media (max-width: 620px) { .board { grid-template-columns: 1fr; } .board svg { max-height: 200px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="sign"><div class="board">
+<div>
+<h1>Touge Club</h1>
+<p>A top-down drift racing game for iPhone and iPad.</p>
+<nav aria-label="On this page"><a href="#privacy">Privacy</a><a href="#help">Help</a><a href="#contact">Contact</a><a href="#credits">Map credits</a></nav>
+</div>
+<svg viewBox="0 0 332 262" role="img" aria-label="The shape of the Irohazaka course"><path d="M316,92 314,89 313,86 313,83 313,80 314,77 314,73 313,70 311,68 308,66 305,66 301,67 298,68 295,69 292,69 288,68 285,67 283,65 280,63 279,60 278,57 278,53 279,50 280,47 281,44 282,40 281,37 280,34 279,31 276,29 274,27 271,25 268,23 265,22 262,20 259,19 256,18 253,17 250,16 246,16 243,17 241,19 238,22 236,24 235,27 233,30 230,32 228,34 225,36 222,37 219,39 216,41 213,43 211,45 209,47 206,50 204,52 202,54 200,57 197,59 194,61 192,63 189,65 186,66 183,68 180,69 177,70 174,72 171,73 168,74 165,75 162,76 158,77 155,78 152,79 149,79 145,80 142,80 139,80 135,80 132,80 129,80 126,81 122,82 120,84 118,87 117,90 118,93 118,97 120,100 121,103 121,106 121,109 121,113 120,116 118,119 116,121 114,124 111,126 109,129 108,132 107,135 106,138 105,141 105,144 105,148 105,151 104,154 104,158 104,161 103,164 103,167 102,171 102,174 102,177 102,181 101,184 98,186 95,187 92,188 89,187 86,185 83,184 81,181 78,179 76,177 73,175 71,173 68,170 66,168 64,165 62,163 60,160 58,157 56,155 54,152 53,149 51,146 49,144 47,141 45,139 42,136 40,134 37,132 34,130 31,129 28,128 25,128 21,129 19,131 17,134 16,137 16,140 18,143 20,146 22,148 25,150 27,152 30,154 33,156 35,158 38,161 40,163 42,165 44,168 46,171 48,173 50,176 51,179 52,182 51,186 50,189 48,191 45,192 41,192 38,192 35,192 32,194 30,197 29,200 28,203 30,206 32,208 34,211 36,214 36,217 35,220 33,223 30,225 28,228 27,231 27,234 29,237 31,239 34,241 37,242 40,244 43,245 44,246" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="316" cy="92" r="10" fill="#FFD21F" stroke="#22252B" stroke-width="2"/></svg>
+</div></header>
+<main>
+<section id="privacy">
+<h2>Privacy</h2>
+<p class="short">Touge Club doesn't collect any information about you. There's no account, no ads and no tracking.</p>
+<h3>What stays on your device</h3>
+<p>Your cars, prize money, race times and settings are saved on your iPhone or iPad so the game can carry on where you left off. We can't see them. They may be part of your own device backup, which is between you and Apple.</p>
+<h3>Motion sensor</h3>
+<p>If you choose tilt steering, the game reads how your device is tilted while you race. It uses that to turn the car, and doesn't save it or send it anywhere. The other ways to steer don't use the sensor.</p>
+<h3>Buying Full Club</h3>
+<p>Apple handles the payment. We never see your name, card or Apple Account. Apple gives us sales totals, and tells the game on your device that you own Full Club.</p>
+<h3>Crash reports from Apple</h3>
+<p>If you've chosen to share analytics with app developers in your device's settings, Apple may show us crash reports. They don't tell us who you are, and you can turn this off in Settings at any time.</p>
+<h3>Deleting your data</h3>
+<p>Delete the game and its saved data goes from your device too. We have nothing to delete, because we never had it.</p>
+<h3>If you email us</h3>
+<p>We'll have your email address and whatever you write. We use it only to answer you, and we'll delete it if you ask.</p>
+<h3>This web page</h3>
+<p>We don't use cookies or analytics here. GitHub hosts the page and logs visitors' IP addresses for security, as its <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> explains. We don't see those logs.</p>
+<h3>Children</h3>
+<p>The same applies to players of every age. The game collects nothing from anyone.</p>
+<h3>Changes</h3>
+<p>If a later version of the game changes any of this, we'll update this page before that version comes out.</p>
+<p class="soft">"We" means the seller named on the game's App Store page. Last updated 28 December 2026.</p>
+</section>
+<section id="help">
+<h2>Help</h2>
+<h3>How do I drift?</h3>
+<p>Hold Drift and steer into the corner. Keep holding while the sparks change from blue to orange to violet, then let go for a push. If holding is awkward, turn on "Tap to drift" in Settings.</p>
+<h3>The steering doesn't suit me</h3>
+<p>Settings has four kinds: buttons, a steering wheel, a thumb slider and tilt. You can also change the sensitivity of the wheel, slider and tilt, swap sides for left-handed play, or add a gas pedal.</p>
+<h3>I bought Full Club but it's still locked</h3>
+<p>Open Settings in the game and tap "Restore purchase". Use the same Apple Account you bought it with. It costs nothing to restore.</p>
+<h3>Can my family share it?</h3>
+<p>Yes. Full Club works with Apple's Family Sharing.</p>
+<h3>How do I get a refund?</h3>
+<p>Apple handles refunds. Ask at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h3>Will my cars move to a new phone?</h3>
+<p>They should come across if you set up the new phone from a backup of the old one. The game doesn't sync between two devices, so an iPhone and an iPad each keep their own garage.</p>
+<h3>Can I play offline?</h3>
+<p>Yes. You only need the internet to buy or restore Full Club.</p>
+<h3>The movement makes me feel unwell</h3>
+<p>In Settings, turn off "Screen shake" and "Camera turns with the car".</p>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Email <a href="mailto:support@deliveryz.com.au?subject=Touge%20Club">support@deliveryz.com.au</a>. If something went wrong, tell us which iPhone or iPad you have and what you were doing at the time.</p>
+</section>
+<section id="credits">
+<h2>Map credits</h2>
+<p>Thirteen courses in Japan, Hong Kong and Macau are made from map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. We simplified the roads and scaled them down. You can <a href="courses.json" download>download those course shapes</a> under the same licence.</p>
+<p>The other circuit outlines come from <a href="https://github.com/bacinger/f1-circuits">a collection by Tomislav Bacinger</a>, used under the MIT License. The full licence is in the game's Settings.</p>
+</section>
+</main>
+<footer><p>Touge Club for iPhone and iPad</p></footer>
+</body>
+</html>
